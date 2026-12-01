@@ -3,367 +3,353 @@
     "news": {
       "macro": [
         {
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEpFREZWNnVpcVBFY3pxbHBnbkFJTWRxZjlBOHNLdFkxb1JEVWdUX2VfWlJhU0dwZEFJc0RUY2w2THFBaWVjbkxpSGRubWxQdHdSYWJFdmc2VVhUX0F1S1gwYXYxcUlsQUY0T0pIQnhhNkNFRXFCWHA3M2xVZWRITtIBhgFBVV95cUxNN0wxOFpVd01FWG9EWlppMC02d1RtcG5wZ1V1a3N1bklHZGFHWDYzUk80cnMwa00yblpXZUdfQV9SMk1fVVRrM0c0OWZuSDlGWjQtN0hUWW1mMTNHVTZObmhSeTllcDZIUE85S2duamlXdE5hNExsamtsaDU2LUJveEF0Q1ZIQQ?oc=5",
-          "pub_raw": "Mon, 23 Nov 2026 21:00:01 GMT",
-          "published": "2026-11-23T21:00:01",
-          "source": "CNBC",
-          "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWHBZbzlzaFcyZVVBRVJ1cTB5eVlkbjd5c1l5dE4wZGRIUm5NWkgxdm1obGpRWVdUZzlMVnE2QnA4cDRBWERDQzBvbnVMRFBBZkhxZGxiSlF1OGpfTlh6VmgyQ0o0WE1GTjY1N01LdWkyZGtNd21nSHV2LVN0ZEFSeGVwSDFGSE9rMUFDMlRMU0JXbHpYYkY3NVB1VDlJOG5a?oc=5",
+          "pub_raw": "Sun, 29 Nov 2026 21:05:02 GMT",
+          "published": "2026-11-29T21:05:02",
+          "source": "Yahoo Finance",
+          "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - Yahoo Finance",
           "topic": "Fed"
         },
         {
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3V1T1pFS0tQMk4zekFHRHpmcUxWMElMNWh0Vjd2MHpodkh2N2dMMV9VRHc0cC1UWEN2aGZ2S0lhRGxiaGhqYWxzNWFIZGFoc0U3X3ZCOVU4QlRwblFMZlFpZ2VHTVQzanNRTE5iMUo0d2tQMTczYVlMRU1FREJ5Yk5xT3NaLXFGcjJiUVFoaG96RDZVanFhRnJ1SDFuR05KWWR3LXcwbw?oc=5",
-          "pub_raw": "Mon, 23 Nov 2026 10:30:00 GMT",
-          "published": "2026-11-23T10:30:00",
-          "source": "Business Insider",
-          "title": "Get ready for 3 consecutive rate hikes starting next month, bank economist warns - Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1d4eXdRUnAwRzQ3ZWg0blBPM21qejgzNTZldWxFdGZfVmlGY0ZJcmdCelZJRV91bHUzX0NtUFdWQ3ltb1FWVGpnd3pPSVVDWlJVRk85WXU1ODgyelEtTXlCeldKeXZDdzExdnl3T0lNN0tYcHp2d0JLMHlmcUxJTkJIT1gydjU0UFhzdkVn?oc=5",
+          "pub_raw": "Mon, 30 Nov 2026 07:28:57 GMT",
+          "published": "2026-11-30T07:28:57",
+          "source": "UBS",
+          "title": "How will Fed rate hikes impact markets? - UBS",
           "topic": "Fed"
         },
         {
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWNVYnFNZV9nd0xLQW9EenZFTEJZS1A0VF9jcXgydHdZMlNUY21sTndVYzZXTThLS19UOThYOF9oZS1hbURtSlBhcUYyTVB1XzB2QUk5dlZva3RlNzlyWmtweDNhUUdyNVJGV290RzNLYTBEU1RXMlpiNEtHZ09HTVFyZ09ldVdKUXNiMHFLSk45Y3RiOWEzWDFB?oc=5",
-          "pub_raw": "Wed, 18 Nov 2026 19:09:22 GMT",
-          "published": "2026-11-18T19:09:22",
-          "source": "The New York Times",
-          "title": "Fed Saw Need to Keep Raising Interest Rates Despite Holding Steady in October - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
+          "pub_raw": "Mon, 30 Nov 2026 18:31:35 GMT",
+          "published": "2026-11-30T18:31:35",
+          "source": "Forbes",
+          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High - Forbes",
           "topic": "Fed"
         },
         {
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbnhUTGphX2ZKNEFtY1lycnBybW13Y1lRZ2JZWGZDT1J1NHBuT2FWSDI3MGVvSnExb0dVRndtaW55MldUWHc0TVNDM05paGJkbXJXZ1NGMV8tZGlydy1JT1lDOFljLUw0V1FrakFPOW5FdHRIUFdxUzZMOHNsWkNhOW9FR2wyeF9fanc?oc=5",
-          "pub_raw": "Fri, 20 Nov 2026 18:49:00 GMT",
-          "published": "2026-11-20T18:49:00",
-          "source": "CBC",
-          "title": "Trump says he's working on a 'fair' trade deal with Canada - CBC",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
+          "pub_raw": "Mon, 30 Nov 2026 11:56:00 GMT",
+          "published": "2026-11-30T11:56:00",
+          "source": "WSJ",
+          "title": "New Tariffs Test U.S.-China Trade Truce - WSJ",
           "topic": "Tariffs"
         },
         {
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1B5ZTVMbHctSmxMMmV2SFRrM25UM2ZvZmJpZkpnMXVCSGRVNjlQbFZrQmVRX1poOXdoQjNiV056eGxRUlhpUnVyclQ3aVBXWHBhS1JXUHZLVmtPcHhVMlotQ2JfbUhZZVRndlg3NzJNci14MEJKdkw1c3BoVWYwOFlBbzlGS25WVGxFRy1tV3h2WGJHV3FOeGpBcnJHSUdvVTc4N2VB?oc=5",
-          "pub_raw": "Tue, 17 Nov 2026 03:49:00 GMT",
-          "published": "2026-11-17T03:49:00",
-          "source": "Reuters",
-          "title": "How Trump and Xi went from tariff war to trade truce - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IQkloM185eWdfMGhXTkZBYmdEWHM2cy1CQjNpODYzQTRRV0V1VzU4akFoUkdsLTJucFZKTlF2MlZtMTgxMV9xZTRoZjdnTjdkRmMtTnd3Y3pZV28?oc=5",
+          "pub_raw": "Thu, 26 Nov 2026 04:10:58 GMT",
+          "published": "2026-11-26T04:10:58",
+          "source": "BBC",
+          "title": "US announces new tariffs on host of countries including China - BBC",
           "topic": "Tariffs"
         }
       ],
       "tickers": {
         "DX-Y.NYB": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82b1RTUlZBaFJBemVTa0lZWDlJUEM4NVJRNjJ1REVUVTJVQ1BiTzJ5a3pEMHU3bE80U0piZy1HdTRRUGxNVXlLMHhiQVFhMzB5?oc=5",
-            "pub_raw": "Wed, 18 Nov 2026 19:32:42 GMT",
-            "published": "2026-11-18T19:32:42",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85MWQ2cnBrdjdRNmpHYzVuMmtidzNvOGtIV0s0MjhHQVV5TFFDWWhGQjR6TnM1RnVISXNuU2Z4M0ZPUldCUnZhR3pZZGdUNUZw?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 15:54:56 GMT",
+            "published": "2026-11-27T15:54:56",
             "source": "Yahoo! Finance Canada",
-            "title": "Invesco DB US Dollar Index Bearish Fund (UDN) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+            "title": "Invesco DB US Dollar Index Bullish Fund (UUP) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNzItajVRRDFnOUdEN2swc1RRYVNYSzJibEljdksxQmJVdDMzcjQ2WlJsa2E4R1QxcF9meXZwLWJLZVc2YTN2Y1V6dUJvWjJQY2ZjVlZ3c01HeE1Sc2xSeUlONEJ4ZmNjT01OUXVCbmxNaUJaX2V0UGlFX2UtVk1uLVZfcjdOM0dYYk5UWUt1U0NkdlRIa2NyLWtxeXM0SHg3X1hRVGdCbmdCd3BBQk9IUUJpRklCOVZOeEFDdjVsNE9NUFNjWmpMeVBtZEtqaG83YkpDVmdEYVNNUmM0a1ppZ1RucHRDR203OTNMV0Y1U3JrdlBP?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 14:16:02 GMT",
-            "published": "2026-11-19T14:16:02",
-            "source": "Stock Traders Daily",
-            "title": "How Invesco Db Us Dollar Index Bullish Fund (UUP) Affects Rotational Strategy Timing - Stock Traders Daily"
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSWZUNnZnUS0temdPOVR4OXVKd3JNeGg3N0ZUZ2pyMU5xY2toN0FnYzJpSVlIZUVsSWlkcC02U2dYS2hPa2gxSDVOajF2VlQ3NWR1cXZMWjlKamVnMkJjRkZUaTU2V2VncjN1QTNxV3RzRHJDZFJYTDlra2gzeWFOM0tGZU9nT0VmNUhkZjlDRUlZSmo4OEl0UGFVS202WDFldng2akFpOHBkOTk0cWlhV1htQTl3aGRpOXhIQUlmaGpwMEV6SEhlbmhGUF9TSjB5dVJ2VkduV2p6OWdHSXZQTWdEcw?oc=5",
+            "pub_raw": "Wed, 25 Nov 2026 15:18:00 GMT",
+            "published": "2026-11-25T15:18:00",
+            "source": "kalkine.ca",
+            "title": "Why the US Dollar Index Is Edging Toward 104: Stock Losses, Tariff Threats and Hot Inflation Spur Safe-Haven Flows - kalkine.ca"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNODd3U3N2Uld2QV9rdTZuTjNlUkFXNUk0X3ZZZjZvYmk3a0I1dnJYVkRMWWotNHlGVU85OFpjTGE2dEZHb3l5TkpxX2NKd25YOTZWejFweUV6clBaZWtEVGpJZEpJMFhLM1ZIQ3JZSjdWaGRBUDlwVzd2eVVHVEd2MmdtT194YkU1OF9UOXViMnVrNjVRQ3A1WU92RkRMajJSYU1kM1g4eDVSbDJabzQtaG1xVTB6Vk9GbDZKa1dBQ21JdF9nbkstNmZDb0V2MFhVYV93dGNKS3c3bEVFbkVIdA?oc=5",
-            "pub_raw": "Fri, 20 Nov 2026 15:44:58 GMT",
-            "published": "2026-11-20T15:44:58",
-            "source": "www.tmgm.com",
-            "title": "Why is the US Dollar Index (DXY) wavering below 104.00 as AI concerns counter Fed rate-hike bets? - www.tmgm.com"
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lNGR0bFNEeUNQMnVZVGZCOHFYZ3dxN0JRSE9WNUFvVXQtV2tzeGJDN3ltRHNwN1lpeVllQk03dXVkMGNscDdKTkRzUVpyaHhDaHJtT08wWVVVVWJlQVRRalg0UWNiT1Nhb2N3QkhsTFlyenZwd1JuZ0N3?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 08:00:00 GMT",
+            "published": "2026-11-27T08:00:00",
+            "source": "GuruFocus",
+            "title": "US Dollar Index (DXY): 104.014 (Nov 2026) \u2014 Historical Chart & Data - GuruFocus"
           }
         ],
         "EGP": [
           {
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSDNuc3gtdzUzZHpKZXBJenFKNDducDUxT1I2WENNYk0wMGwwdGhiU1FNalNGQ0MtdHItQkRyTUdmb1RRYmhRTFdPcGNmZjhQN1V0cF8zTzhQZkVyZkZoUUFYQk9xbTdPbWhsb1lkOEJLQjBGaFhkNWptSlhILUE3Nkk0di1QZWYzZG1SSWVNVQ?oc=5",
-            "pub_raw": "Wed, 18 Nov 2026 19:52:11 GMT",
-            "published": "2026-11-18T19:52:11",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjZreU5UUDZ0aDRvR0w2ODB6STZTSTE5OTFkSFFlWUpxV2RHSExFSEo1SDdDdW5qY2xzNzJ2RWR0Q2h3YWNfeDlVUG5sT2hNRGViaXFOVFpZZlo0bGtHYlBCbldpTGxsQldIRW00S1RKZ2dsc3Q3WFJCaGk5dTg4UEtTUVNybnlRYjVUWFlKUmhackttUUE?oc=5",
+            "pub_raw": "Thu, 26 Nov 2026 15:40:03 GMT",
+            "published": "2026-11-26T15:40:03",
             "source": "Yahoo Finance",
-            "title": "EastGroup Properties, Inc. (EGP) Stock Forecasts - Yahoo Finance"
+            "title": "SHO or EGP: Which Is the Better Value Stock Right Now? - Yahoo Finance"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdl9jcmhwaFJpbmJQUjZCNDVuMVJUV2FCLUxwN1RkOGV2d2ZnUlk1TlNTa2s2VndsMlZKdTBTSUtmZkFyTmJ2WHBTdHVEUVp3YzJyZEx6aEtjUnJlcTNjSmF2MUxEcG1qYjQ3QmV2OG1INkFFYVpVSWQ1eTV2bkZXRTNybDVYVVZmWUdmOTVFYTE2bFpzUllfWldkVUhOZF9fRmJENzVOYV9QdlA4eFZZVm92dkRRMmFSWlpMVWVqNHRtNkgtX3F6SHBKYTlmdw?oc=5",
-            "pub_raw": "Fri, 20 Nov 2026 21:44:02 GMT",
-            "published": "2026-11-20T21:44:02",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT3FsUW1hb0VpVEozejY1bUZrUHhxT3NhV09iakY1S2c5RWgxZHZDY2tfR2k3R0ZTOWM4bHN3VUJqYkpYQWdYdE94V1U2NUtLVG15elFRdExTNDQwQlN4MTdNSWVuMm8xNWFNYjdnbEtzM1hXa09vVS0tLS14S2xkTl9MbDlkT2R3VEE?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 18:00:43 GMT",
+            "published": "2026-11-30T18:00:43",
+            "source": "Beinsure",
+            "title": "Misr Life Insurance prices $176.4 mn IPO ahead of Egypt listing - Beinsure"
+          },
+          {
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEU1ODV1TE4tbWlhYU1xdkpYdG80UGhPS05lOTFWOFFoaWRCOW1tSmllekdMd3ZyR2ZOSkhPMEpZS1l2LUNHX2szYmgyNjItTnBPOGpFLXJJX0ZDb0R1dWkyV2lxX0dEUXlCUmx0WXNiWTU0UUtXU0l3bzFvWlQtYm15dklCUnNPNWpjcE40bVNLOTFjNDdfUmg3ZTJaSGVsYzhFOTRkRUljNHFzZWZxSEswVHJBZzZhbGkxMjQyeGQyRkk2?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 18:14:02 GMT",
+            "published": "2026-11-30T18:14:02",
             "source": "Stock Traders Daily",
-            "title": "Technical Reactions to EGP Trends in Macro Strategies - Stock Traders Daily"
-          },
-          {
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWkw3c1FjTC1ScVdNMU82Ym5tanNYd0RtYkZIOXJXSU13Z1g1cEhuSTRfVjZLelh2LW00SXFDNUNGTFBEMEsxLVJqVHpmRkZZT3VMRUV3MDBaTGQ0STU4YzMwVURuMXJlYnp6czlkb0ZDSG5VYWpaMjRLRHlwXzNaS2cxLWRGVlVOaFljNEs2bUg0ejNIMHQ4NVpYYVJxSWxqWl84dWZwcDFLWDdwU0tyaTJuOWNLQmg4d3VnaDdGaFRrZkpKTk9PaGRWSXNQdnpYNG9VYUVla1JPVGl1?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 09:48:32 GMT",
-            "published": "2026-11-19T09:48:32",
-            "source": "MarketBeat",
-            "title": "EastGroup Properties, Inc. (EGP) - What Are Investment Firms Thinking About This Stock? - MarketBeat"
+            "title": "Understanding the Setup: (EGP) and Scalable Risk - Stock Traders Daily"
           }
         ],
         "FR": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10b29zSk9LcVNSN3p6WXlSRUtiT0ZjN0JmWHk4V2gyc2pWUy03NE9fdlc0amdjNE5IS1htMGh2TkpiR1RpVEE?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 08:00:00 GMT",
-            "published": "2026-11-19T08:00:00",
-            "source": "StockInvest.us",
-            "title": "First Industrial Realty Trust Stock Price Forecast. Should You Buy FR? - StockInvest.us"
-          },
-          {
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLXRxZkNvWjhwcEVMVGFFWmVGR0pMV2N2STMtMG5Nclo4eEozai1nSVJPaUtzdWVoR0NPVTFZNGpkcFZJWHp1LWQtc1p5cXR0cEM3RzdzQVlqenlVY3ZMVDFXclJQaTBLMUtoaFZoVklpa3FHRU85Ml9hZWJoM1Q3UmFjTVJKWXVtZXlaenBWZw?oc=5",
-            "pub_raw": "Wed, 18 Nov 2026 23:00:41 GMT",
-            "published": "2026-11-18T23:00:41",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hZ1NNQkJQTWl5NERtZXQwemdvUzhwT2V6SXAwc0NyLXFwZWR6b0lOZ1llcWtOby01c2lNelBkRTltM2tjTmoxeWhNNFAySnc?oc=5",
+            "pub_raw": "Sat, 28 Nov 2026 13:50:40 GMT",
+            "published": "2026-11-28T13:50:40",
             "source": "Yahoo Finance",
-            "title": "First Industrial Realty Trust, (FR) Stock Forecasts - Yahoo Finance"
+            "title": "AXA SA (CS.PA) Stock Price, News, Quote & History - Yahoo Finance"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHZTTEJyVkUwT3NrUlljLUZWYXFCZnhyZFJoeXQyc0prVWxjTlhhU3hwRDBkVHJ2RWloNVZlLVdOV3NBSzQ1TjFfblFBNDQwLV82c1k1RDdWbHg5NlZOWkM0Z0RyNmxFMGJMcURULU9RMW52dEVxOFZjZTJxdDJ0X29udUZSbE5KeFk1RHdKbDNCUzRaRVo0WGptbkxYTFEzWDVsOXREU3ZoTHBYX29EcDhvb3BWaFE?oc=5",
-            "pub_raw": "Fri, 20 Nov 2026 21:28:32 GMT",
-            "published": "2026-11-20T21:28:32",
-            "source": "Investing.com",
-            "title": "First Industrial Realty Trust stock hits 52-week low at $53.25 - Investing.com"
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR090Y3BETFFfTDExVjBrdEdjcEs1VmVFQ0JxNzQtdENVRUI1QmZSMmVlcUxVc0tyME9SUWdPckVXVExQaGhQUC01MjJtTjhq?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 21:00:00 GMT",
+            "published": "2026-11-27T21:00:00",
+            "source": "Stocks Down Under",
+            "title": "First Industrial Realty Trust Inc (NYSE:FR) Share Price, Forecast & Analysis - Stocks Down Under"
+          },
+          {
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rU2lwWHdBelZuWHVNUnZYc09xc1dNUTRjRUF4dkFfOXV6Mk14TzdsRnJZdVVLbDZHRTYxOEhGRGxSRnVSR2ZKQ1FSa0lBQXB1b0ZjSjhnWWJlY1Badng0RWpXWXd2b252UF82Z1gtVGM?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 08:00:00 GMT",
+            "published": "2026-11-27T08:00:00",
+            "source": "Simply Wall St",
+            "title": "Valeo (ENXTPA:FR) - Stock Analysis - Simply Wall St"
           }
         ],
         "GXO": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02OHNmRmVhVV9zZUY2N0o0S0gyWkdubTJLVzJYZVd0UzUwZHQ4Qi1XdUZtamtONExYekE1bmJ1SEhmVV9EdUNGRmNUQ0ZPSUFsd0tqdFZtR19kOGp6czJYdFBQTGM?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 12:34:17 GMT",
-            "published": "2026-11-23T12:34:17",
-            "source": "Yahoo Finance Singapore",
-            "title": "GXO Jan 2029 40.000 call (GXO290119C00040000) stock price, news, quote and history - Yahoo Finance Singapore"
-          },
-          {
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05OVlJam9nWUIzcEcxTWFMVWR1bFNOODJ0QnA2Tk1TbHNXSE5WODJwd0FmbXU4VFdseWJ3MjR2VVdkbWFrcWY4TmhqU2ZTM1preGhYMXZPZE1KclhFeXVzWTgxdm02XzY3R1Y3M1NyTQ?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 13:36:18 GMT",
-            "published": "2026-11-23T13:36:18",
-            "source": "Yahoo Finance Singapore",
-            "title": "GXO Jan 2028 35.000 call (GXO280121C00035000) stock historical prices and data - Yahoo Finance Singapore"
-          },
-          {
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tc0ttSm9tbGVhS1YxRzdwbF9TNU44VXlxd3BKRzlOMFl1dTNtLVNwQTJvekttNmlGMzdrRHZsLUpXREpydmZrVTJZNHhIZDdLdUY3RlR5cm9QRzNqdW9pR0xEYk1QUFNDdzRvTA?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 10:31:10 GMT",
-            "published": "2026-11-23T10:31:10",
-            "source": "Yahoo Finance Australia",
-            "title": "GXO Dec 2026 42.500 put (GXO261218P00042500) interactive stock chart - Yahoo Finance Australia"
+            "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pM0RwQ0oyTGREX3NCeTBHbElkelNGV09vS3Y4RGd1MzNKRzlhY1ZPMFBDbHBnSmFZaVhYOEFxN0h1YWhWeU5v?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 22:46:31 GMT",
+            "published": "2026-11-27T22:46:31",
+            "source": "StockInvest.us",
+            "title": "Gxo Logistics Stock Price Forecast. Should You Buy GXO? - StockInvest.us"
           }
         ],
         "MANH": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53aXh6d3dKbkZXNzk1UndYT3dIMzU1ekd2bDVTR1NNU0RQM1RMVlh4MUU5UmpXS016akxvZldMSmtqdW95aW5Qdg?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 08:00:00 GMT",
-            "published": "2026-11-19T08:00:00",
-            "source": "StockInvest.us",
-            "title": "Manhattan Associates Stock Price Forecast. Should You Buy MANH? - StockInvest.us"
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTE4Z0pKV3FIcDBTaV9xNG1WVnVTdVRQTlk3NGItWHVtYTR5U3o4SUNWUHRnNklodzBrc0JrYlhPRFpXeFVRUWtWbWRkT1d0RlR4bDdIYXhHaVpOVWZCLWpuY2VWQXR5WHJmeXR3aDNDVFRKSkQzQkNNOVBZcTk0OEVidW9oN1JQNmxkcThET0lKY0MxZ3l3eWlwRlZyOERpV1lDWDRB?oc=5",
+            "pub_raw": "Sun, 29 Nov 2026 09:05:58 GMT",
+            "published": "2026-11-29T09:05:58",
+            "source": "Yahoo Finance",
+            "title": "Manhattan Associates (MANH) Stock Trades At A Premium To Cash Flow - Yahoo Finance"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PUEs4YWJ6dU5DaXQ3ajE5QkQ0Q2NmWGpnVzRaZnpjcUs5UnNvczZfQ0xpN2N1c1hTRmNpdG1Va2FQdDBzbTNjTU1mZXlBa1ZSMlNaMWQyZnJtYmNUREFzUFVON3Frdw?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 13:41:44 GMT",
-            "published": "2026-11-23T13:41:44",
-            "source": "Yahoo Finance Singapore",
-            "title": "MANH Apr 2027 270.000 put (MANH270416P00270000) stock price, news, quote and history - Yahoo Finance Singapore"
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjdvempiVGhhTHVhWUh5RE1UazFTTGxwdjQteEVYSThVMVZqMGNMWlFULUtQVHRKcVcxZ3JmNTFHUTZpc2VZRVVFSkE0SEQ4MTQtdEJpQUpGRlNQRXdpVVNwMGI3NDhMVUVxQmp5Y3puVDRtdG1jY19GZ1FhM2NVOW5lR1I0SE1OT3IzUGExcWNxOUk?oc=5",
+            "pub_raw": "Sat, 28 Nov 2026 00:10:59 GMT",
+            "published": "2026-11-28T00:10:59",
+            "source": "Yahoo! Finance Canada",
+            "title": "Manhattan Associates, Inc. (MANH) Stock Forecasts - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1VVU4OUNtX2VYbVJ5SUozRWhhVnREdTdrNExJMkpiRzRZR3JCYUNIQ2pwNHFEaDVSWTE2NDJCLXpHeUZ0SXUyYkxCYkpXUk1BZmdTTTRfSkVCaUwzNmNJWS1EWEg2UFRuallYVWpyZU0yQ2ttcFFFQU1XNEZYQQ?oc=5",
-            "pub_raw": "Sat, 21 Nov 2026 08:00:00 GMT",
-            "published": "2026-11-21T08:00:00",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUk9DdU9kYnh6SzJPaUxST0pEQUp5NV9BdzNuczJJbGxuZVFOZl91dkY4VXNBcHpic2NtNXFSUDJLcHJoZ2tUankwaTd2bEFuMTl5eEJzNEpMbkdVRUVyQXhXWWM1WUd4MVBuR3RpdHdlTC00NnlUZjhoS2dUSFl5eUIwbHRqZk0?oc=5",
+            "pub_raw": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "published": "2026-11-24T08:00:00",
             "source": "Simply Wall St",
-            "title": "Manhattan Associates (Nasdaq:MANH) - Stock Analysis - Simply Wall St"
+            "title": "Manhattan Associates (NasdaqGS:MANH) Stock Forecast & Analyst Predictions - Simply Wall St"
           }
         ],
         "MLI": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5zLXozbDZqTXBCMG9DcWxya1F6d2lXV3RTSmJvTlNTNHpOOEtOdEpHcTFGdzJvMUZhSGJDaHdqMTZramFibVVN?oc=5",
-            "pub_raw": "Fri, 20 Nov 2026 22:48:25 GMT",
-            "published": "2026-11-20T22:48:25",
-            "source": "StockInvest.us",
-            "title": "Mueller Industries Stock Price Forecast. Should You Buy MLI? - StockInvest.us"
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MRGRLZEppeFlXd3hLRGEyZjVfVGZiWG1NWTBXcnZRYmU0Sk5abzVLTlhuclJrVWduWnlmNEZtemdpaXlCaWFsd0dxa2ZCQ2dP?oc=5",
+            "pub_raw": "Thu, 26 Nov 2026 12:10:13 GMT",
+            "published": "2026-11-26T12:10:13",
+            "source": "Yahoo! Finance Canada",
+            "title": "Mueller Industries, Inc. (MLI) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFVTdUtqeE5xVS1WaWYtZ0JocTJNMlZxb0J2YlBENGpxOEdVOTJsajIzU2cyU1QwMUdVUHNVMGg5WTJMWG0zZHBkdGhtVHBaSDlNc0FEdTFXOE54MWd1UV9jTUFydnV1bWhSc0lfVU5HNW5kMHNWS0diVUVYbmo1STUzMHBiajljc2dSSG1rdw?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 01:48:40 GMT",
-            "published": "2026-11-19T01:48:40",
-            "source": "Yahoo Finance",
-            "title": "Mueller Industries, Inc. (MLI) Stock Forecasts - Yahoo Finance"
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1BDVVg3ZHRoNG9NZmNPSkNEd0pnazBLcVc5RWZvQjlBQmUyM3ExeWs5Y0thUTItRE1ETUNmS1pMTGVXX0lKdE9mSzdZeEx1QnRJa3RsUTkyV18yOXd3ejl0MkNmdUxYU0RDRHVZUmFDOVJESTBCN0FQWmpWd3I1ZXJBMUtQTG40ZjEwRjNrSTE1YzZPWUdtMnczc0dPcm5wM1FXOWIza3pDZl9mWjEwRWRmSFo3QzJRVGVId3R6Q3lqSEU?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 13:30:58 GMT",
+            "published": "2026-11-30T13:30:58",
+            "source": "ChartMill",
+            "title": "Mueller Industries (NYSE:MLI): Affordable Growth Backed by Strong Fundamentals - ChartMill"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONlltd1RjYmlSdXlXQkdtMnh1UkRHekN0RDV4VmJucnMtUGJaMjFSY082cjA0YkdHOUE1RXdXVjI1U2gtZjA3NXMxR0Y4YlBlUkJnZ25hS000NWd5UlhtaTRhWU14LTg0TWVfTHNXWDRYR2pzQUY1S1NrZmFLMk14TDNXc2VodkNadU9CeUxscExvQXFJUGhwS0ZhMEFYSy1seG9YT2x1WTNOM1lhUEZPSUpvZlZDRXkyemtrSlIwNTNDT2RvRHRzX0p3?oc=5",
-            "pub_raw": "Sun, 22 Nov 2026 09:12:02 GMT",
-            "published": "2026-11-22T09:12:02",
-            "source": "MarketBeat",
-            "title": "Mueller Industries, Inc. $MLI Stock Purchased by First Trust Advisors LP - MarketBeat"
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WFZzUGJHMWduaUhfaEc1emdLb3RFS3ZPUUFHVWFNXzBfMEtPdkhzdTQtMHZnb1U5LUVOWEtBVWhvdkpVeV9ZQ2prSm9TYmI3QkJERFdTdEZnQzI4N1JtbXdxNGRiMWpTWjZyRw?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 12:57:52 GMT",
+            "published": "2026-11-30T12:57:52",
+            "source": "Yahoo! Finance Canada",
+            "title": "MLI Dec 2027 35.000 call (MLI271217C00035000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada"
           }
         ],
         "NSC": [
           {
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWRkaEVJelk0QTVkb2d0YjRNWERmd0ZxbEhudzdaTmRBWGc0X09kWkxnUTY2NDkwcmI5VjRneU5fRUZRVVNTNmtpYW13cS1aT0VVazNBM0FNZ1V4al90MzNfbmpQeFZ5aWo3dE1lUkFBd1VFYkFzNXR1cDgxYjRIQnZLeWR2dDJMSG5WWXV5bjR2UXFTUzVtYTJlUHprV3lSOE5TRVVkY00ycXBwbUVESGxmVm03WGNleUo4NXJIcDFIbXYydzd4VDNZNENQVUdlWlAzT0FkeVpsaE9BNlE?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 21:44:00 GMT",
-            "published": "2026-11-23T21:44:00",
-            "source": "MarketWatch",
-            "title": "Norfolk Southern Corp. stock rises Monday, still underperforms market - MarketWatch"
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTN0Vm5FTm4zM3lGNnJ3ekZUVTlLTkNmTlRVRW1EZWhXcjh6ZEVCRlVPQ2tFUHB0Q0tRMTdQRWNuNTZuQmRGRy1CX0ZOZFFKZS1ZYi1SZFVzR2RsWmJTTXlXYVNQN0VHTEhjMkZuaFJhWkkydVp5cDJLYTlkSEVlR1pmSk9SU01JTEVUVy1YVi1BbU1GY2UxUXNNSzAtRmttRUFvN245Y3A3QzM3YW5OU2hEaDBBa1dnS0pGRE5WLXFXNmhoT0VpNEtqZWF6ZmZNY044Z1RmT2M5eC11aS00YzNWc0dlWW4zQTliZmNR0gGCAkFVX3lxTE9iajd3RTNBY05jOC1Vb2pJaVVldE9ncGRTeUdTYlJFNHQwSS1MSXlFYmU1NmJ0d0ZveDVHLVpkcU5HeVhrWTE4NGVxZEpuY2YwNXEydEdtY0pITFBKeWk4bDJfVnJYeDdfYkp4Vkl4bGZ2dFdjVU5vMHN0cjRlLV9rZ0ZSb2RKWUR1T2RIU0U2Y2phMmFOVkJkM2lNTUVHUF9zOXVfNGc5NEU4SnpiTkg3U1F4NXMzQk5vdGI0RFA1ZkNybnNGa2ZGNzdxOERhNm5WX3RPRlh2OGxJVGJTWFdCMkhIUWxmcWlnQVU1OUNSSlQycFpfNGVhczlWQk5XVGFuZw?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 17:22:58 GMT",
+            "published": "2026-11-30T17:22:58",
+            "source": "WSB-TV",
+            "title": "Law firms preparing class action lawsuit against Norfolk Southern, set exclusion deadline - WSB-TV"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Sml1a1NHZ2lINHBpekd2b3M4MWc0Z18ya3hDbXkyLVp5cWtBSkpTa2licGRMczRzYW5fYmhGRXY4N2hYZ0dRV2lEb2ZfaGla?oc=5",
-            "pub_raw": "Sun, 22 Nov 2026 16:59:52 GMT",
-            "published": "2026-11-22T16:59:52",
-            "source": "Yahoo Finance Australia",
-            "title": "Norfolk Southern Corporation (NSC) stock price, news, quote and history - Yahoo Finance Australia"
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUpMd1VSMWdGcFY1dnU2WVlDVnROYVVpM29OemNQdTlyU3B4cXVFLURfZ1NESnhRVkRSMDlGN2QyRWsybnlLVk9jeVhHMXhxM0tnNVc1MDcwS0ZlNzRUTmFxVV9MdVJsZ2pMSm9sT3hZcm82QlpiX3A2d0lhRGs0V3ExZnFsOTBDQWQ4MkZYWWl1SHhEWHotRU94OElleUdEbXc?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 19:48:22 GMT",
+            "published": "2026-11-30T19:48:22",
+            "source": "Railway Supply",
+            "title": "Norfolk Southern PSR safety class action narrowed, with opt-out due Jan. 7 - Railway Supply"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXF6WFJkUUQxQWxGSTFQM192RXZrUGVCdVZnUktlMFlyUWhpTnBTbkZmb3pJaHpXR040SjlsNkhMV1h0OXAxWGs5d21MczRXbkFLQy1maEhhODYwSS13MEduanliWXhpTVVsUVN4M3ZHQi1wNmltZU9YTnNPYVdhTm9aRlJiUGRyQUpuYVpNbG5ES2hZeWR0VGpxZnhSNS1uRHJkYXNLLS0?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 12:21:02 GMT",
-            "published": "2026-11-23T12:21:02",
-            "source": "Yahoo Finance",
-            "title": "Norfolk Southern Stock: Analyst Estimates & Ratings - Yahoo Finance"
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90RlJYVV9vNGJNOXh6UE92Ym5kS0JJcjhheklXOHd3U1FuRUE1b2ozMjBVRGt0ZS0zWkppRlJNamJ1OXNrTHlWZ2FtXy01c3dOSXdMWmlqWlU?oc=5",
+            "pub_raw": "Wed, 25 Nov 2026 23:47:30 GMT",
+            "published": "2026-11-25T23:47:30",
+            "source": "Webull",
+            "title": "Here\u2019s How Much You Would Have Made Owning Norfolk Southern Stock In The Last 20 Years - Webull"
           }
         ],
         "PLD": [
           {
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMkZhSUxzNUtacUNRZ3lCWEF0QUhteHEwSzVOQmlyT05IdjUtaW1Da2N1bmpGeU52REN2NkZITndUWjdLRGdUeldPQThxeFlqUjlTMV92QlE0alZ5QkIzTUFGYjJxdU1DMmRCeUJEejV4aHU1UEdJVHBPOVluUVBWcXFJN2VlTmNuYzZHVW5JRHVKNHpNTWFiNTR1Q0dJNFB5cUpieTdMalk2NkdmdWs4bHZZVXU1dUhrLUNtSmhaS1NuaU53LVVmUjI3Y3NzQVlUTVlhY0tLN1JBUUFy?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 14:45:10 GMT",
-            "published": "2026-11-23T14:45:10",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTF3dXdCakxKLURmZ3JZTWZobTY5RFZPamk2Mnp6M0JSTlRnRHhiYTlMTzNIYXBGMlRCai1abW5ITmlWNzlOTnppTGIxSnd0M1lxV2hFZXQwendFSGFOMDNRSVBBMzZUdEQ3NkFHU1RoRjlMTFFpOERZcmhLcmVMS2RyTS1yc1lieFdjWmVMVVJ5dXJpdDh3OGNfZw?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 15:10:33 GMT",
+            "published": "2026-11-27T15:10:33",
+            "source": "Yahoo Finance",
+            "title": "Prologis (PLD) Stock Looks Fully Valued With Cash Flow In Focus - Yahoo Finance"
+          },
+          {
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObWppZ0FGWjc2QWxZeHN2X0I4YnpiUlpiNndrSEtCZlJHTlNRN1JucThrejJ3dzhfOFpHSEl1MTFjckJQN3NFUWZxQmJuTHJHa0wyTDEyVFpjVXVvWEJhOTBkRW90VzVYR0ZUMGo1dGFtMnd4YzVrU2kzNmJpY0VQcGFfRkRJX3YwZ3RCdWxTdjlhV2QzaEFCWWR4bkphd2ZHakJCMG1GYnljODZBUzF0Nkx1cDdWZndWeFlBQ2dxaEtWVDVmOUpPY1BuMG1ZZw?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 15:01:36 GMT",
+            "published": "2026-11-30T15:01:36",
             "source": "TradingView",
-            "title": "REG - Northern Trust Corp SEGRO PLC Prologis, Inc. - Form 8.3-Prologis, Inc. - TradingView"
+            "title": "REG - Franklin Templeton Prologis, Inc. - Form 8.3 - Prologis, Inc - TradingView"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTl3RXRIWU5jMldxZU51T25RVlRuSjFQSGVzTTR0dWNfYkIwN0Rnbk9UeXhlY09CdXVMRF8tNDd3Y2lFZlVkaFhsMTExdWhZWVVoUjVKRkRmNHpCSENuNjFvRGlHN0o4aWJLd0Jnclk2Q09FSzVfYlNxMGtrUks5Y0NYaWdkbzlPTHJ0bkU2bHg0bDctMk96X0xHWWdTVmU0Qnc?oc=5",
-            "pub_raw": "Fri, 20 Nov 2026 20:55:07 GMT",
-            "published": "2026-11-20T20:55:07",
-            "source": "Investing.com",
-            "title": "Prologis stock hits 52-week low at 122.61 USD - Investing.com"
-          },
-          {
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk9IN1plTENTQ210N0RWQXl0ZlliY3VLN2QxUWtxVmVVZDJ0Z2RUTVl1N2pjMER3ajNiRng3Zm9QLVBZLUlFSHJ3cmhCLXU0aTViMFlNZy04dXZmSDZwUllJNkJMbFJ6TTJiZkhyeldNd0dCa2tBT04zazBaZnhpd0w5VkhIdTJUeE5HYVNLbEJIREZxazF6TE1JWnNVMmox?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 08:00:00 GMT",
-            "published": "2026-11-19T08:00:00",
-            "source": "Quantisnow",
-            "title": "Prologis (PLD) director Kelly bought 4,700 shares for $587K at $124.97 - Quantisnow"
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LdFBPUy0zQWNrdno0N1VVamk3VmE3VHJFQUpRcFc0MndlWDlDQzNQMlBPNTV6UEFUTjRMR3B5cjF3QkxpUWt5b2k4ZFNPN3REOFY4Zm0yd083TVFjZk5YMmRHdS1EVVZFb1U2dmdudmtVM3VpaXc?oc=5",
+            "pub_raw": "Tue, 01 Dec 2026 00:25:42 GMT",
+            "published": "2026-12-01T00:25:42",
+            "source": "CryptoRank",
+            "title": "Wrapped Prologis Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoRank"
           }
         ],
         "SPY": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdS1YZ2dYZWdRb1BmWUFVak92c25HQjVTT1V1RjkybnlwRnR0OWZRcHhybUhtWnNWd0lyZGpfeThkdkFLSnh1bUpKNGxDMmRib3lSbTI4UTFnbVU0cFF3Tm03MHI5UTk0Tk9CVDd0c3dZcmdCUV9TVTI4VEFtMEp3am1mVm1sR0l3OVd0QzVndlYtcHh4bXFLM2dkdUc5UWR6QkRhX0NDNGk?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 15:00:00 GMT",
-            "published": "2026-11-23T15:00:00",
-            "source": "Fortune",
-            "title": "Jensen Huang is back as Nvidia CEO, but now must grapple with a wave of investigations - Fortune"
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQndmbHhEbmFEUmo3M3lqTUxGeEM0aGsycXFUQVlpQml1MjRQVEZsVlR6UzNLbFVZbWtpT0dPYjRtRUtrV291TFA4SUV1VzE1MHNXY0RlZUFVQmFnNXlCeFFFLWtlWlAtWHNqYi1yN3A2ZVIwOG9mWlpKd1dWa1FueUpJQ2ZHMzZ1Um91Z01jVWtydWotY3FGazlidFJQLW8?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 19:58:03 GMT",
+            "published": "2026-11-30T19:58:03",
+            "source": "Yahoo Finance",
+            "title": "Here's What History Says December Will Bring for the Vanguard S&P 500 ETF - Yahoo Finance"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGLU9yX2djdGRQV01hM0llUENSZ0U3a1YzQU1WdWx5Z0dMMVJGUFduWkhJTjBxOHVVeE9SN1lyaE1sNjdJYWVENzhrRUJ2cXNUZEZHaUpRUHE0UXM?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 19:14:44 GMT",
-            "published": "2026-11-23T19:14:44",
-            "source": "BBC",
-            "title": "Donald Trump says he 'convinced' Nvidia to reinstate Jensen Huang - BBC"
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVGlENEdTbkNzWlpSYkd4UjgxVkl1a0M3VW9hdWJYT1Y2a2xlRlF0YlFfNXdRZ3FUTkRUNVZVQTllMXdRcDNXYmNSVXl6WHJaWHBpRjFuZ0hWNmdYeDBybEx2S2N1ZThjT1ZoX05mNjA2Sm1USWZ3dlB1WDZzbTVabjBlY3YtbThGTGl1SGFrcVc2U0xuMlVxR0RraGNKVjdEbkh2czdHa1ZaeWRkbjI1U2dtRFdUYkxsTFBnVGd1Tl9Ld21SNGVlY0djTXJsUlVWMV9qYmY5QWVLaEp1ZnVDVkNlcGpRRno1aXVocGRYeXhuYU0?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 06:22:07 GMT",
+            "published": "2026-11-30T06:22:07",
+            "source": "Benzinga",
+            "title": "Bill Ackman Predicts a Stock Market Bull Run - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN0JOTnVBM0xCNG1OUnBEc3A0d2pFdFVMa3NpS01YT1VLaFpwY0hLODNkNXJlTTVSMVZVb0tpeVlyYm1Idmt6Y05naTIxYTRwZXhiUF9vMTB5LW4zVkFxMzlJZHZYN05vMVF3eWpVSkVvT1dNbkZrNS1wNC1Mc3VPdERpRkNqWFFNQ2lZVkF4dkM4SUFyV1Rva1BIeUJDVGxjZXhaVEpJdGJ0b0ZpT0pPZ196MUpKd1NKdFJwS1VMRDI4dXFCSEJrSHhyMnJsTnByWE9qUUJOZUhER3pyXy1ocndnaUdnRU5WUnNFV0ZVQndGdjZha1JJ?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 20:00:03 GMT",
-            "published": "2026-11-23T20:00:03",
-            "source": "The Motley Fool",
-            "title": "In 2026, 30% of All Money Invested in Stock ETFs Has Gone Into These 6 Popular Funds. Should These ETFs Be in Your Portfolio? - The Motley Fool"
+            "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd081ZTVKSGR0LXRDZ3p5cGpzb2pyeFQ1akthN3RZOW5TaGl3cm00X2pvTjl6MElYUVFBSThaT0xnUTdJRzRuUEVrMEY0dnR3SlFjRTFOSnJNeENuMVhfSDVTTFl5T0w4SVNyc2dta096dG5Mb1BsR0dtNW5MTV9QX2VQUW1nNWFuUWhnZWFKMG9aekliaUNNVjBZZ3VqTl9yNmpZc3FhNXRHQnRPd1JJMXZMbld4cU1vbHF3VXdydnVMd2EzbGlUdHp1dVRZejJRS2piTDljdHlfNzJxNS0wX21LOFBIcTNoUXU3cjA0Qks1WDZoalJCZjhXR1Y1eURyR3pOX1R1V21iTGdtZzl4aWRVYm91WTRXdnNTeHlLR2tYODhGVFR0WXBZT24?oc=5",
+            "pub_raw": "Sat, 28 Nov 2026 17:23:00 GMT",
+            "published": "2026-11-28T17:23:00",
+            "source": "24/7 Wall St.",
+            "title": "Warren Buffett Told His Trustee to Put 90% of His Wife's Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50 - 24/7 Wall St."
           }
         ],
         "TLT": [
           {
             "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xbTE3VklVV3Zycy1RenhjN0htUGVnRHNXQV9vaFZxcU5EaVRIcjBTdFFNNXBXNlIyckJKODZFNklIdkg1WjdhTTJfMkkweFRV?oc=5",
-            "pub_raw": "Sat, 21 Nov 2026 14:51:42 GMT",
-            "published": "2026-11-21T14:51:42",
+            "pub_raw": "Sun, 29 Nov 2026 18:43:27 GMT",
+            "published": "2026-11-29T18:43:27",
             "source": "Yahoo! Finance Canada",
             "title": "iShares 20+ Year Treasury Bond ETF (TLT) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMGxhOVdvOGZvVzhYVTFTVFJVWXpxNmRJVmJDc2wwcW5BUnJnaEJSM0lHdXpEWmhhQ2MyaDBNOFY4c3hLWXpnNU5vMFpoc3Jadkdral90UFcxSWJZYzNjSGJjNFNxYUhsZnNFY2Fqc1k4ZUx2SFJCbTVhU2N4V3FOXzFWbEJpSXpodlJlQjFaQ3hHcjFOS3hwSHN5XzBPRUpSbmUyQVljcmd2MTk0aklmRlZlZVpMUHNCTE13ZlBVUEMyZlFUVFlJQWtmaTh3SWJTUmVhVXhlUU9CLVktSGE0SG5OMDlibVFSbndsRA?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 14:36:00 GMT",
-            "published": "2026-11-23T14:36:00",
-            "source": "kalkine.ca",
-            "title": "How Is a 10-Year Yield Near 4.94% Shaping the Outlook for iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT) as Futures Rebound? - kalkine.ca"
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQclFyMEhvVmRjdFJnT3BmWmFva05WMlE4dHlxTzFzSUZuSjNRa1dFeGpkUmdpQkNvZmZIRG5ScEtDWVQ5S05QRUdSN0FRS3ZSbHh1dmN2eVprcTVzaU82aXlLdWhfY0xYcEU1QTJZbEdfa0pGYkVJSjdiaW9PeTZGemMyOHF4dUxmSHJ1ZnFqUjk3clRNbHNDYmNvRGFjSHh4VmtOSERkSkR0Zi1NdmJWQ2lENnRkOElHOUdRWWlPaFhneHhfZy13ZW5hd2xNbHNmaFRERkVlTjZGVVJETTdB?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 22:53:00 GMT",
+            "published": "2026-11-27T22:53:00",
+            "source": "TradingView",
+            "title": "Theralase Technologies Inc. (TLT) Reports 60.4% Complete Response Rate in Phase II Study - TradingView"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQOWIxcjNlTmJVMEZxMDd1dElIQkpOMXlKQzhlZVJEVzVtZS1tbDdGUzluQVpLVnZ3WDlTMWJ0Y0VJRk80NmM3d05oV2plUTlFdldrWDhzOWJ5VERkbDY2c2xOdHpHNWdSdmtIMU5FVElVYVRxZkN3X2NDZTVSUWZPRXYxVTJFdFp3a0JmR1N5MHdtX0hWUzRzcTFra0tPUUprNUNReHBpYzBNT0lBU2JtOWw4QzJQdVp2VmY0RVdNZEU2TWMtZG4tZVZEbmE2bHF6RERyTVRGeTlOdThiSmFnbGhhWWNvbU1KT0Z3d1h0WFlvRUg1UWU2STVIc2xISmE4Mm5WbkJUZzhKcV81RGoyZ1dfLXlaX2Q4TjlLRXU2LWRCaHVicmp3cTRma09tdXRGaThfNkZNUkhkM2ZTQ3VyZU9RVjJjS2hvVkRpYTdRU0tNM0l0TVFOeVVMMVdsYWxmaDVHb0ZEQy1WZk1OMllUZjVTdlFIbW9XTl83Zjg5Tm8tVzRlUHdUS0FJaw?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 14:37:00 GMT",
-            "published": "2026-11-23T14:37:00",
-            "source": "kalkine.ca",
-            "title": "Why Are Forecasters Still Eyeing 10,000 for the S&P 500 Amid Rate Warnings for SPDR S&P 500 ETF Trust (NYSEARCA:SPY), iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT), iShares Core S&P 500 ETF (NYSEARCA:IVV) and Vanguard Total Stock Ma - kalkine.ca"
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWXZRSjVkc2U5b0ZtNThmNXBtTVFHYXFaenM4OUZjXzBDSDBvU0RRSmc4NW16dUxaZHp2Rjkwd1BMdE1uT09aaEJCTDRRUHFMaGJ4cFdTOTA4eDRuRU9LaHdRbEtWc0dZQ3BlRzhPekhnTWs1Tkk3ZUg3eTVyUl9RNmpmcGlUdlpxMHBwN0p3NnZ6YUZFRnB1Z0o5enB3MEF0RWRRU2pYNER5WGRrOE9QYW9pWURMRGZJVEx3Ui15UUpoZ0FJdXQ1S3kzNzlRdk0?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 23:52:26 GMT",
+            "published": "2026-11-27T23:52:26",
+            "source": "TradingView",
+            "title": "The Weekly Spread: What Shaped US Treasury Yields And The Dollar This Week - TradingView"
           }
         ],
         "UNP": [
           {
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0xfUDdWdzhjZ3A0U2piQS1SU0pfUmVmY1VtdmpWNzBxaUZwTXB4NWVDZWFrdExQdnVicmdXTi00ci1TaThWTWNqNC1GU0JWQWtRVjJzME12SF9rRUliTWdXcC1mX0lPcXllS2l4eEdLdDJCSDgzUDBJUnBXbENJV0dobWVqaDFkc0ZodWhHRmpRd0hoWlF5ZmcwQjJsR0FSUldIcA?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 16:15:43 GMT",
-            "published": "2026-11-23T16:15:43",
-            "source": "Quantisnow",
-            "title": "Union Pacific and Norfolk Southern CEOs: A Year of Listening... - Quantisnow"
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuTWtEVlJaMkR5TW5CaVVzUUswNXlrS3hQRFpWeEU1UmxBS2lGT3RNRXJ1NXZoXzZlSjc3V3Nqb09SSHY5aGJxZDhZUjh5R2tz?oc=5",
+            "pub_raw": "Sun, 29 Nov 2026 15:09:32 GMT",
+            "published": "2026-11-29T15:09:32",
+            "source": "Yahoo! Finance Canada",
+            "title": "Union Pacific Corporation (UNP) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc19tTDhpSFpVLW1nbmFVRE1GWV9GWVVmUWRNc2FZZ3BqOFhkOEc2Ti1ZZnBtVlJKZ3lpejR0MFpUdzVQV0dyNUpHWkNzbmtwYU9fbVFXQXBYMW4weEhSUXFucGUtZkdJRjRITXM1NVM5NElRckNlcjZaMTcyM2pTY3dkNVFiQWpIVklZSTNfMHZ6T29YWHRWUVQwSGtfUnQ4X0JBRld3dDhMeHdfVU9BVzB2MS0tM1dUS3hjLXhlNDJZdEx2UHNOVUdKa09IVmhmZG5oMnhEREh0M0hNRG1Db2ktaw?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 22:55:09 GMT",
-            "published": "2026-11-23T22:55:09",
-            "source": "www.marketscreener.com",
-            "title": "Union Pacific Keeps Quarterly Dividend at $1.42 per Share, Payable Dec. 30, to Shareholders of Record Dec. 4 - www.marketscreener.com"
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNE5TdHNlS0NOLVlkWWJWWUlkNDFoTkVGc1VyWjZpVjduRXV6SVFpWUFyX3BoejB4VDQtSHZfOVdNSnhxbmZyZXlqMFFKc3pEQUhZRFBHSmx2Z09VQThZX1JQYXpyNk81b21GeDQwbjVJZWZLN3VHWlV5LXMwel9pMFB6aVd2cThGTmE0TFkzUkhTbzNWbk42RG51ZFdCQkwya2d3bVkxTnhjcjlzR3BuWldhQ0xTWG1NWHhNZEx1VFl1b3B6cVFyREdzN2bSAdIBQVVfeXFMTk1ya2M2M0s5NHdabUM3aGY4U1JkNk9OMElNNUpHOTRVYVk0VGp6QmlSaHpkTHN1aFRlMU9TQmRBcWdKbW1qS3VGMl9VOUpFRTJET1dxa2VyT2t0MzFTWkM5R2FVdXl5cjQyc2ktZjBHUW5uVTk3VXRZNXNfeC01ZXhqZDhtaHJheHBmVHFBbkNhYVFwYzR0cEhaME5DUHpSNUREdHFMSHBobF91X3VOMk9UdnZBNkpweEFGVnR0VmxNb3NRYnZJRS1HNWNjNHJIeDZB?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 22:09:49 GMT",
+            "published": "2026-11-30T22:09:49",
+            "source": "Simply Wall St",
+            "title": "Can Union Pacific (UNP) Justify A Pricey Stock On Cash Flow? - Simply Wall St"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmE5TDMwVUREdlZjWEx4RExoanFfbzA5ajk0MzR2eHl2Wk0xRFhVNlhFTG04LWVVV2FfWEhVaTc4ZE5nNnZwbW9VQVNTOWt0ZEpzblljY19TZTcwejZHN1pzWFgtYXJLcDg3WUV2NHJqNkhtcE1SekpveWdCbUFROVFfeUNtMEpfRGtqLU8wU2NEUktJZkFjUEU2YU1IZFA3R01feURjeTBLdWJl?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 21:15:00 GMT",
-            "published": "2026-11-23T21:15:00",
-            "source": "Stock Titan",
-            "title": "Union Pacific has paid a dividend for 127 straight years. - Stock Titan"
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm53a2ZCWnNtbXhNOEhLeEthRDhEZHlZaDRydFBYSng4VlZ5YnhLNEhqanBxbnZQa0RhWERVRW5ZRTc2SzkxS2J3ODZQMkpscVljOHVudDlhX1hiNXlVeDFWVEFiM1NvOWV4MEJHZ055eVBXd29SNDNGSUZMYkJsdXdmTUlrT0JjRWZnQ3Vmb2hyX2x4bnREQWJ3OGlyQVRER0NRMmNydWJiRGxaNDY4NEpIWEtIX0lLYTFWcTlsVQ?oc=5",
+            "pub_raw": "Tue, 24 Nov 2026 17:37:25 GMT",
+            "published": "2026-11-24T17:37:25",
+            "source": "Seeking Alpha",
+            "title": "Momentum builds for the Union Pacific-Norfolk Southern deal reaching the finish line (UNP:NYSE) - Seeking Alpha"
           }
         ],
         "VRT": [
           {
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1RkQzVwOUgxcGRCa1RsTW56Y255TVQ0NjJZYzhhQWp3ZHdubE5HWU8tSkFFV1FGNzkxZ2ZEWGE2b2QwWnY1UzUyTGlYQmphbWZ5MzF4MmozN1loN2RrWGFBa2VpTEo3S3B6X1N3cU1XdENfTXQ3THhJdXpweGh4VVJ5cEtWWmk2dWw2b2UySVI4Vm9CVThoMnZndw?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 15:08:12 GMT",
-            "published": "2026-11-23T15:08:12",
-            "source": "Yahoo Finance",
-            "title": "Vertiv (VRT) Stock Looks Like A Bargain On Cash Flow - Yahoo Finance"
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kb1k2aFNLT2w2S2pGZS1PcGN2RzJHYTc0cE44dm8zVjRid2x4eVMtb0daSkdOUVBwSWtmZS0wTzh5YUhpQkFENHNzd244OXl0OTdkM295dWp4NThOWVhjZVdZM1U?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 21:57:12 GMT",
+            "published": "2026-11-30T21:57:12",
+            "source": "Yahoo! Finance Canada",
+            "title": "VRT Dec 2026 177.500 put (VRT261218P00177500) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbk5vZkkyWmR1YWtlSE9NLWJnNmtoeVFzOTdueUd3S3VLSVJrNnpXSHNVRzBUc2t1enFyUWs4UW9maVljZ0I4MjFwaWdGbWlPdEVDZ244Mm9vdnJ1TEdFZF9KWjVuVzk4V0I5eXNPYm83Nk1OV1R5aVpSbWtCR01Bb1JaaGdfUGZuRFdHLTFZbzEwYkJRaHR6cnFZX1RqTDZV?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 07:16:17 GMT",
-            "published": "2026-11-23T07:16:17",
-            "source": "Trefis",
-            "title": "What Is Behind The Fall In Vertiv Stock? - Trefis"
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YUUcwYkpyRUlSZzF6cGxLWWxrSjVNeEd2RzFKOUhQMzhQUVFINmo2OUNWNnB3aE1jS2xBc042eURNeFdUU2xKb25CUVRLbS1LSVlXaVFvY080S1JzWG84Rmw5VGk?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 20:52:03 GMT",
+            "published": "2026-11-30T20:52:03",
+            "source": "Yahoo! Finance Canada",
+            "title": "VRT Dec 2026 305.000 call (VRT261211C00305000) Stock Price, News, Quote & History - Yahoo! Finance Canada"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGpWWkxaU0dhUXA1ZFJoUjJMMWNHSFhZWGl2QTVGQTluVGR2b29mdUNSNTFVXy1kS3lVaGdjczhWaE8tZGp6azJSSkxtc3pSSnF5dTZKZlJWdzJxSlV5VEZLekQ4eWpWUHQ5UVZVTjlvNlJKdHBzaXptNzRaOHB6VnVQQkNyRlZkUVdBdE1tVFZYcHRWc0w0UHN4WQ?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 12:50:42 GMT",
-            "published": "2026-11-23T12:50:42",
-            "source": "Quantisnow",
-            "title": "Vertiv downgraded by Robert W. Baird with a new price target - Quantisnow"
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1la2hxU096eWJCeXJTeUx4dFNmdzJHQmlUT1N6aENtbVRxWG1JQTlNTGJqUU1tRGhNaGFkeHZBczRZUV9HbGZnbkpwU1JiaExpUElaTndXOU5ZREtydEV3ajhPMnZ5Nmxnal9tTDZIcw?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 22:43:02 GMT",
+            "published": "2026-11-30T22:43:02",
+            "source": "Yahoo! Finance Canada",
+            "title": "VRT Feb 2027 130.000 put (VRT270219P00130000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada"
           }
         ],
         "XLI": [
           {
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3UHdObDBhVHpDb0VNOWVDRlphZnJ0NGg1b1dzMGt3TVE5SmtnUkx3M3ZNa3pSN0RrWU5CLUxlYm5abzVxbG5qM0QtdlBuS0RJ?oc=5",
-            "pub_raw": "Sat, 21 Nov 2026 15:01:57 GMT",
-            "published": "2026-11-21T15:01:57",
-            "source": "Yahoo! Finance Canada",
-            "title": "State Street Industrial Select Sector SPDR ETF (XLI) Stock Price, News, Quote & History - Yahoo! Finance Canada"
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KQ0h4M2pGS0Y3Wm5tZG4waGRGa09BcEhPb1c0V1NpaWhBbm9zN1hlbUdtaGgzS3E3UThDSlY1bXpEeEZIbzZKUzRhMVhOTnFGeDZKSzNVVjVWdEVTZkJZS2NXaGc?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 15:45:25 GMT",
+            "published": "2026-11-30T15:45:25",
+            "source": "Yahoo Finance UK",
+            "title": "XLI Dec 2026 167.000 call (XLI261211C00167000) stock price, news, quote and history - Yahoo Finance UK"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUNVVnQtRDh6d2ViQkktdFV4Y3NFLW1vRjQ4cXB2LXBaY2Roa0lKTVBmVkk0c3JPZ1VqeXByNDRNMk9wNGVaOHdOeldZeGViYzFsbHMwMTNlaUI0YlhMM3VVZkc0YlZ5dXVueGN1azBSdUZ4VC1fWTVtTGM0OHNpR056N3ZqNG8wQ2lzRGdwb2h4b3NXR18zSW1tUjAwT1lub2ZDV183TWVoVl9xNXRvdVlIbkNZYWVWTW9TUGJhcWRDdXY3YjBhTmtTZm9kUkhvOHo2SjBJWUd1UQ?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 18:44:00 GMT",
-            "published": "2026-11-23T18:44:00",
-            "source": "Foreign Policy Journal",
-            "title": "XLI ETF (NYSEARCA: XLI) Deploys $169 Million In One-Sided Industrial Buying Spree With Zero Sales - Foreign Policy Journal"
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tTTFIbEo3V0ZnV3RacnljSWhoN09DdnZlN2FhQlJFbVprdmdRTVBGdTNkSUo2UmV4dkhLcEtpZ3E4bERvOHRLN3pUN0pjakwwYVVMS0NuS3A1V056eWVLaG9xZ3c0T00wWUMxOQ?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 16:23:46 GMT",
+            "published": "2026-11-30T16:23:46",
+            "source": "Yahoo Finance UK",
+            "title": "XLI Dec 2026 182.500 call (XLI261204C00182500) interactive stock chart - Yahoo Finance UK"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZzl3cWdFMktVVVNqYzhWdFpBNFJiNFFIMTdZS0VaVUlQdHMxeUZ4bmdESUhTQ012R1hmLTBncHFMbzF5ZmVDdGNfWDlfUlhNZlZhQW5Za2IzQTV5NjlvOERGX3ZBWWdfWVg0YW95TWx4Nk5ETUFkbG1VcWo3QXlHVkI4STB0YzRMOU9UR1o3VlJlV0pYYXZrUmlSX3hZTTVBUlFKSnJ2NkJHM0R4cHpKbEhRTTB3SjVGclZTa05aSW9oeE9hQkxkeUE5dUM?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 15:04:01 GMT",
-            "published": "2026-11-19T15:04:01",
-            "source": "Stock Traders Daily",
-            "title": "Technical Reactions to XLI Trends in Macro Strategies - Stock Traders Daily"
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvSUs4T2Y1TTZhbXB4UVJtTF8zTEdxZHc1TmNDRmJyaVZUQlltaTZXbUNMSTlDaUh6cGJvenJKd3hZRXlmWWZ5Z25HcHItYlkxSXFONUN4ci0zNWJQNjZoS0FkQkk3UFJGVnFSVQ?oc=5",
+            "pub_raw": "Mon, 30 Nov 2026 17:15:50 GMT",
+            "published": "2026-11-30T17:15:50",
+            "source": "Yahoo Finance UK",
+            "title": "XLI Jan 2029 166.000 put (XLI290119P00166000) interactive stock chart - Yahoo Finance UK"
           }
         ],
         "XRT": [
           {
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdjN4SmFuZHQxYTlnWk9aOEROX05DUDJ2NmI1QWZ4VFlpWWdwbGFVU3FZaUpOY0l3UE9aVTMwQnNVbklLVHBYY19TZ2FjZTU0ZUt4MEQtLXZBdHo1YXV0U1dKQ09ZbDg0RkVxU0dianE0cEhOTHNqamhLUEtBNmQ3Z1c2dWlkdW53Q3NZZkU4QkNQWUV1YlE?oc=5",
-            "pub_raw": "Thu, 19 Nov 2026 10:20:03 GMT",
-            "published": "2026-11-19T10:20:03",
-            "source": "Yahoo Finance",
-            "title": "Is State Street SPDR S&P Retail ETF (XRT) a Strong ETF Right Now? - Yahoo Finance"
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQnowTWtmMTQzdEFKRTRiQVhkUXMwT1JrY19aOWV1TUVwb1hvalY2Y3BKYTlMQXd4Z0RVU0FmSWtGQmNob0NjYXZjZ1BwbXhfTlBQOVo0SEZRemd3dGYtZ1gtbGotdTRXZHNWZDk4Wjg0NERIRUp3eWNVZkVZdEFwVDh0RUVvNTY0U2tHYUw1ZFZDRk1HbWRNdU55QW1MU2RHYm1ONVppWElTM2Zkb3BRYklnNUVCZEJvRlFTQldzcHNIMWZxNjVuZnNLYzRlbGdza204?oc=5",
+            "pub_raw": "Wed, 25 Nov 2026 16:05:23 GMT",
+            "published": "2026-11-25T16:05:23",
+            "source": "Benzinga",
+            "title": "Jim Cramer Sees More Upside in These Retail Stocks as XRT ETF Leaves Tech Behind - Benzinga"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOQnJ6OWk1b2xhOUF2MTFHOWJPMzV4OXZ3R0ladTdSZkRzSlFSTkpqZDhvUjVDdXlCYVFSS3dPZ2YzYV9IWTI2cEF0a3ZNaVB6M1A5QnNQOTNhRndXN3lmWVBMX0RITldqdWNGeDgyZERlSExDVmYzX2NvR2E3TkRud3B2RFpULVljXy1lZ1hPdWxRbmVGeDFnbkNSVTlkNDkxQTNxTFhoNjZoMjE0OXFvczRFTEVQY1VuQ2xsNWNVekFqODd1T1BaTzcwQUVfQjM1MmFnbUZuVkFJbVZnZWE4X2E1c3FTUGZTNHpabUtRSWtEclZMQVBpcWFhM2xVNUI2M3hOdXZSVlJURFBXSUVlandWTm1DYjF6ZkU3R2Q4bzR3TjBKMC1lb2RuWnNCYzhxV1RQbmMzSXpEUldNcjFBdGZvM3VMUzZuaFBQbHEwcFZjQUprWFQ4RnZ4VDZ4ZFRFeDYtdXExdHUtRUFiNW96VVU3U3FFUQ?oc=5",
-            "pub_raw": "Mon, 23 Nov 2026 14:32:00 GMT",
-            "published": "2026-11-23T14:32:00",
-            "source": "Kalkine",
-            "title": "Can an 8.6% Five-Session Stock Slide Cool Holiday Shopping Signals From Best Buy (NYSE:BBY), SPDR S&P Retail ETF (NYSEARCA:XRT), Vanguard Total Stock Market ETF (NYSEARCA:VTI) and Consumer Discretionary Select Sector SPDR Fund (NYSE - Kalkine"
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnMzMWFTWjN4dVRjaHlUR0JZdzJjNWJMbFVDUDZWTnV2dkVLNG1oTUhYRjVVTWNMU2ViR0o1OEpSeXUtVTQtUEdtbnU3dklQUHBURXhQZVBxTm52cnFGSXNlLTB6V192cC1CVEk3azFKSlRtUDBRVnEwV3hBNXU5cEtxX2FBYklNM1c3X3dTWTRDSnowV2tjNUs4U0VBVEdIeWxDZ28yVHR5cUF3U3JYZFJoNER6RFJJYkE1cGJ5SG1nQ3FfVmNTdkhrUTdJYnFsa3FaUmdPTQ?oc=5",
+            "pub_raw": "Fri, 27 Nov 2026 17:22:23 GMT",
+            "published": "2026-11-27T17:22:23",
+            "source": "Benzinga",
+            "title": "Black Friday Spending Is Booming, But These Retail ETFs Could Tell a Different Story - Benzinga"
           },
           {
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlFjQnU3TS1BTjFhcjhmVlNFcC0xQmFlWlNNOU5EaU1SMmIyLVAyNk81SkZ2YWgxZ3F2VGJBa1lLUG4xVktDVnJLNDNXekg4R2ZfSWlWcW9CLXhTXzZmenlWOFUwWDZDamtjVzhqM2ZkVVpodlk5SEpsX2ZYQm9JT2djbHBSZ3ViWXBUamtiM0FpX180cFE?oc=5",
-            "pub_raw": "Wed, 18 Nov 2026 10:20:02 GMT",
-            "published": "2026-11-18T10:20:02",
-            "source": "Yahoo Finance",
-            "title": "Should You Invest in the State Street SPDR S&P Retail ETF (XRT)? - Yahoo Finance"
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTZwQ2lBVloweHJGem9pbXI4azNkbUI3d1Y5c0hNOE5XWjQ2SV83c3U1ejFvWUdpQ1pYeGVORDdFWWtuazBTeXVFcVNPRGhmRkJaOFpZbnRaYXRwWDZQdFJydE1yNmNRNFlzMjZGM2JrVmJwMHctd0lYaHM3eFdtTkdtSE43ekdDRFNsTEozX015WWd2N29lQk1pNWZjWVk?oc=5",
+            "pub_raw": "Thu, 26 Nov 2026 14:00:42 GMT",
+            "published": "2026-11-26T14:00:42",
+            "source": "Seeking Alpha",
+            "title": "Gen Z is helping to bring back the Black Friday shopping run (XRT:NYSEARCA) - Seeking Alpha"
           }
         ]
       }
@@ -384,14 +370,13 @@
     },
     "stocks": {
       "DX-Y.NYB": {
-        "asof": "2026-11-23",
-        "high_52w": 104.32,
+        "asof": "2026-11-30",
+        "high_52w": 104.41,
         "label": "US Dollar Index",
-        "last": 104.32,
+        "last": 104.41,
         "low_52w": 96.22,
         "range_pct": 100.0,
         "sparkline": [
-          99.12,
           100.22,
           100.97,
           101.93,
@@ -402,21 +387,21 @@
           102.3,
           103.41,
           103.81,
-          104.32
+          104.01,
+          104.41
         ],
         "ticker": "DX-Y.NYB",
-        "weekly_pct": 0.74,
-        "ytd_pct": 5.99
+        "weekly_pct": 0.58,
+        "ytd_pct": 6.08
       },
       "EGP": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 221.45,
         "label": "EastGroup Properties",
-        "last": 197.37,
+        "last": 198.08,
         "low_52w": 172.92,
-        "range_pct": 50.4,
+        "range_pct": 51.8,
         "sparkline": [
-          196.41,
           200.62,
           199.78,
           195.78,
@@ -427,21 +412,21 @@
           193.81,
           197.62,
           191.7,
-          197.37
+          199.81,
+          198.08
         ],
         "ticker": "EGP",
-        "weekly_pct": 0.56,
-        "ytd_pct": 12.45
+        "weekly_pct": 3.33,
+        "ytd_pct": 12.86
       },
       "FR": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 68.3,
         "label": "First Industrial Realty",
-        "last": 54.06,
+        "last": 55.05,
         "low_52w": 53.05,
-        "range_pct": 6.6,
+        "range_pct": 13.1,
         "sparkline": [
-          60.88,
           61.29,
           60.67,
           59.46,
@@ -452,19 +437,20 @@
           53.76,
           55.18,
           53.05,
-          54.06
+          55.31,
+          55.05
         ],
         "ticker": "FR",
-        "weekly_pct": -1.6,
-        "ytd_pct": -4.28
+        "weekly_pct": 3.77,
+        "ytd_pct": -2.52
       },
       "GXO": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-27",
         "high_52w": 65.59,
         "label": "GXO Logistics",
-        "last": 54.75,
+        "last": 55.95,
         "low_52w": 44.17,
-        "range_pct": 49.4,
+        "range_pct": 55.0,
         "sparkline": [
           45.84,
           45.92,
@@ -477,21 +463,20 @@
           55.18,
           54.63,
           52.13,
-          54.75
+          55.95
         ],
         "ticker": "GXO",
-        "weekly_pct": -4.22,
-        "ytd_pct": 0.83
+        "weekly_pct": 3.86,
+        "ytd_pct": 3.04
       },
       "MANH": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 260.41,
         "label": "Manhattan Associates",
-        "last": 245.0,
+        "last": 248.86,
         "low_52w": 120.88,
-        "range_pct": 89.0,
+        "range_pct": 91.7,
         "sparkline": [
-          201.82,
           211.46,
           206.03,
           204.15,
@@ -502,21 +487,21 @@
           252.78,
           257.15,
           243.0,
-          245.0
+          253.36,
+          248.86
         ],
         "ticker": "MANH",
-        "weekly_pct": -5.01,
-        "ytd_pct": 46.46
+        "weekly_pct": 2.41,
+        "ytd_pct": 48.77
       },
       "MLI": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 70.03,
         "label": "Mueller Industries",
-        "last": 52.08,
+        "last": 54.16,
         "low_52w": 49.85,
-        "range_pct": 11.0,
+        "range_pct": 21.4,
         "sparkline": [
-          60.48,
           60.07,
           60.52,
           62.56,
@@ -527,21 +512,21 @@
           52.96,
           54.89,
           49.85,
-          52.08
+          54.13,
+          54.16
         ],
         "ticker": "MLI",
-        "weekly_pct": -3.5,
-        "ytd_pct": -10.06
+        "weekly_pct": 8.65,
+        "ytd_pct": -6.47
       },
       "NSC": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 351.53,
         "label": "Norfolk Southern",
-        "last": 316.65,
+        "last": 326.92,
         "low_52w": 274.77,
-        "range_pct": 54.6,
+        "range_pct": 67.9,
         "sparkline": [
-          318.96,
           312.87,
           311.72,
           316.14,
@@ -552,21 +537,21 @@
           319.94,
           327.88,
           311.01,
-          316.65
+          327.4,
+          326.92
         ],
         "ticker": "NSC",
-        "weekly_pct": -3.83,
-        "ytd_pct": 11.88
+        "weekly_pct": 5.12,
+        "ytd_pct": 15.51
       },
       "PLD": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 148.88,
         "label": "Prologis",
-        "last": 125.14,
-        "low_52w": 121.96,
-        "range_pct": 11.8,
+        "last": 126.68,
+        "low_52w": 122.5,
+        "range_pct": 15.8,
         "sparkline": [
-          134.68,
           134.84,
           133.05,
           128.91,
@@ -577,21 +562,46 @@
           126.96,
           128.67,
           122.5,
-          125.14
+          126.95,
+          126.68
         ],
         "ticker": "PLD",
-        "weekly_pct": -1.93,
-        "ytd_pct": -0.76
+        "weekly_pct": 3.41,
+        "ytd_pct": 0.46
+      },
+      "SPY": {
+        "asof": "2026-11-30",
+        "high_52w": 779.09,
+        "label": "S&P 500 ETF",
+        "last": 732.92,
+        "low_52w": 628.78,
+        "range_pct": 69.3,
+        "sparkline": [
+          761.69,
+          771.35,
+          769.64,
+          778.57,
+          763.25,
+          759.97,
+          755.72,
+          735.29,
+          754.37,
+          689.81,
+          728.32,
+          732.92
+        ],
+        "ticker": "SPY",
+        "weekly_pct": 6.25,
+        "ytd_pct": 8.12
       },
       "TLT": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 87.73,
         "label": "20+ Year Treasury ETF",
-        "last": 81.69,
+        "last": 81.51,
         "low_52w": 76.79,
-        "range_pct": 44.8,
+        "range_pct": 43.2,
         "sparkline": [
-          80.21,
           80.58,
           78.67,
           77.16,
@@ -602,21 +612,21 @@
           81.92,
           79.38,
           81.45,
-          81.69
+          81.27,
+          81.51
         ],
         "ticker": "TLT",
-        "weekly_pct": 2.91,
-        "ytd_pct": -2.45
+        "weekly_pct": 0.07,
+        "ytd_pct": -2.67
       },
       "UNP": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 309.19,
         "label": "Union Pacific",
-        "last": 288.89,
+        "last": 299.06,
         "low_52w": 218.38,
-        "range_pct": 77.6,
+        "range_pct": 88.8,
         "sparkline": [
-          284.4,
           279.37,
           273.79,
           278.28,
@@ -627,46 +637,46 @@
           290.16,
           302.44,
           287.29,
-          288.89
+          297.89,
+          299.06
         ],
         "ticker": "UNP",
-        "weekly_pct": -4.88,
-        "ytd_pct": 26.46
+        "weekly_pct": 4.1,
+        "ytd_pct": 30.91
       },
       "VRT": {
-        "asof": "2026-11-23",
-        "high_52w": 376.06,
+        "asof": "2026-11-27",
+        "high_52w": 375.86,
         "label": "Vertiv Holdings",
-        "last": 186.35,
-        "low_52w": 149.73,
-        "range_pct": 16.2,
+        "last": 178.71,
+        "low_52w": 149.65,
+        "range_pct": 12.8,
         "sparkline": [
-          257.0,
-          249.39,
-          253.28,
-          252.18,
-          242.78,
-          206.42,
-          194.32,
-          232.5,
-          182.86,
-          202.07,
-          166.24,
-          186.35
+          256.86,
+          249.26,
+          253.14,
+          252.04,
+          242.65,
+          206.31,
+          194.22,
+          232.38,
+          182.76,
+          201.96,
+          166.15,
+          178.71
         ],
         "ticker": "VRT",
-        "weekly_pct": -1.23,
-        "ytd_pct": 6.19
+        "weekly_pct": -3.34,
+        "ytd_pct": 1.89
       },
       "XLI": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 186.01,
         "label": "Industrial Select Sector SPDR",
-        "last": 162.47,
-        "low_52w": 147.94,
-        "range_pct": 38.2,
+        "last": 166.95,
+        "low_52w": 149.73,
+        "range_pct": 47.5,
         "sparkline": [
-          171.91,
           169.29,
           170.43,
           169.95,
@@ -677,21 +687,21 @@
           162.67,
           168.78,
           156.37,
-          162.47
+          165.56,
+          166.95
         ],
         "ticker": "XLI",
-        "weekly_pct": -1.93,
-        "ytd_pct": 3.66
+        "weekly_pct": 6.77,
+        "ytd_pct": 6.52
       },
       "XRT": {
-        "asof": "2026-11-23",
+        "asof": "2026-11-30",
         "high_52w": 93.72,
         "label": "SPDR S&P Retail ETF",
-        "last": 87.66,
+        "last": 89.24,
         "low_52w": 78.04,
-        "range_pct": 61.4,
+        "range_pct": 71.4,
         "sparkline": [
-          84.61,
           81.86,
           82.47,
           82.63,
@@ -702,13 +712,14 @@
           89.5,
           91.05,
           86.49,
-          87.66
+          90.69,
+          89.24
         ],
         "ticker": "XRT",
-        "weekly_pct": -2.15,
-        "ytd_pct": 2.76
+        "weekly_pct": 3.18,
+        "ytd_pct": 4.61
       }
     }
   },
-  "generated_at": "2026-11-23 23:44 UTC"
+  "generated_at": "2026-12-01 01:43 UTC"
 }
